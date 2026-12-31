@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ESP GRABER — ESP32 + CC1101 carrier PCB | MarauTech</title>
+<meta name="description" content="Explore the ESP GRABER bare PCB in 3D. Check ESP32, CC1101 and OLED footprints and plan your parts before soldering.">
+<meta property="og:image" content="https://marautech.github.io/ESP-GRABER/layout.jpg">
+<link rel="icon" href="marau.jpg"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./three.module.min.js"}}</script>
+<body><header><a href="#" class="logo"><img src="marau.jpg" alt="MarauTech"></a><nav><a href="#parts">Parts</a><a href="#build">Assembly</a><a href="#gallery">Photos</a></nav><a class="shop" href="https://www.elecrow.com/esp-graber-pcb.html">Elecrow ↗</a></header>
+<main><section class="hero"><div class="intro"><small>RF SERIES &nbsp; / &nbsp; 01</small><h1>ESP<br>GRABER<span>.</span></h1>
+<h2>ESP32 + CC1101 carrier PCB</h2><p>Bring the radio, display and four controls onto one board for your bench. Use the model to check where each module sits.</p>
+<a class="buy" href="https://www.elecrow.com/esp-graber-pcb.html">Buy bare PCB <b>↗</b></a><p class="note">One unpopulated board. All parts sold separately.</p></div>
+<div class="studio"><div class="top"><small>01 &nbsp; / &nbsp; BOARD VIEW</small><button id="spin" hidden>Rotate</button></div>
+<div class="stage"><img id="still" src="front.jpg" alt="ESP GRABER bare board with ESP32 at bottom left and controls on the right"><canvas hidden aria-label="Drag to rotate the illustrative 3D model"></canvas></div>
+<div id="switch" hidden><button aria-pressed="true">PCB</button><button>Assembled</button><button>Exploded</button><button>Back</button></div><p id="caption" aria-live="polite">Original front view · See both sides below</p></div></section>
+<section id="parts"><small>02 &nbsp; / &nbsp; SOURCING</small><h2>Check the fit.</h2><p>Match the header layout and pin order to the photos before ordering. Module names alone do not guarantee a fit.</p>
+<div class="grid"><article><small>01 / RADIO</small><h3>CC1101</h3>One breakout with a 2 × 4 header. Check its orientation against the square pad and the module documentation.</article><article><small>02 / DISPLAY</small><h3>0.96″ OLED</h3>One I²C display. With the board facing you, the labels read GND, VCC, SCL, SDA from left to right.</article><article><small>03 / INPUT</small><h3>4 switches</h3>Four momentary, four-leg tactile switches for Up, Down, OK and Back. Check the lead spacing before purchase.</article><article><small>04 / HOST</small><h3>ESP32</h3>One development board. Count 19 positions per side and check the row spacing and USB end. A 30-pin module will not match.</article></div>
+<a href="layout.jpg">Open the illustrated parts guide ↗</a> &nbsp; <a href="parts.csv" download>Parts list ↓</a></section>
+<section id="build"><small>03 &nbsp; / &nbsp; BENCH NOTES</small><h2>Before soldering.</h2>
+<ol><li>Compare the front and back with your board. Confirm the pinout of each module and the display supply polarity. Check the fit with power disconnected.</li><li>Program and check the ESP32 separately first, as marked on the PCB. Leave space for the USB cable when positioning the board.</li><li>Fit the switches and headers first. Check alignment after soldering one pin, then finish the remaining joints. Keep the display clear of the buttons.</li><li>Inspect the joints for bridges and check for power shorts before connecting USB. Verify the display and each button separately.</li></ol><p>Use radio hardware only in authorized tests and within local frequency and power limits. The PCB alone has no radio or firmware.</p></section>
+<section id="gallery"><small>04 &nbsp; / &nbsp; ORIGINAL PRODUCT IMAGES</small><h2>Both sides.</h2><div class="photos"><a href="front.jpg"><img loading="lazy" src="front.jpg" alt="Front silkscreen and headers">Front ↗</a><a href="back.jpg"><img loading="lazy" src="back.jpg" alt="Back of ESP GRABER">Back ↗</a></div></section></main>
+<footer>MarauTech &nbsp; / &nbsp; ESP GRABER by Teapot174 <a href="https://github.com/MarauTech/ESP-GRABER/tree/main/docs">Site files ↗</a></footer>
+<script type="module" src="studio.js"></script></body></html>

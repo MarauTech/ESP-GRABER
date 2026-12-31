@@ -1,0 +1,7 @@
+Part,Quantity,Check,Included
+ESP GRABER carrier,1,Bare PCB,Yes
+ESP32 development board,1,2 x 19 positions - check row spacing and pinout,No
+CC1101 breakout,1,2 x 4 header - verify orientation,No
+0.96 inch OLED,1,I2C - GND VCC SCL SDA,No
+Tactile switch,4,Four legs - check spacing,No
+Headers,As needed,Match module footprint,No
