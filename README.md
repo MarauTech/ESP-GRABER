@@ -1,6 +1,14 @@
 # 🚀 ESP-GRABER  
 **Multiband RF Signal Tool for ESP32 + CC1101**
 
+**[Buy the bare PCB on Elecrow · $11.99](https://www.elecrow.com/esp-graber-pcb.html)** · [Explore the 3D model and parts list](https://marautech.github.io/ESP-GRABER/)
+
+[![MarauTech ESP GRABER bare PCB beside an example build. Only the bare board is included.](Banner.jpg)](https://www.elecrow.com/esp-graber-pcb.html)
+
+Already have a 38-pin ESP32? Check your header spacing against the [board photos](https://marautech.github.io/ESP-GRABER/#gallery) before ordering. The ESP32, CC1101, OLED and switches are sold separately.
+
+**Polska wersja** · [Kup samą płytkę na Elecrow](https://www.elecrow.com/esp-graber-pcb.html) · [Model 3D i lista części](https://marautech.github.io/ESP-GRABER/#parts). Elementy do montażu kupujesz osobno.
+
 ---
 
 ## 🇬🇧 ABOUT
